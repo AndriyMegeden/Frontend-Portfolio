@@ -1,0 +1,432 @@
+@use '../cards/project-card.scss';
+
+.projects-section {
+    position: relative;
+    padding: 8rem 0 10rem;
+    overflow: clip;
+    color: #f5f5f5;
+
+    &__heading {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    &__heading-main {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+
+        .word {
+            display: block;
+            padding-right: 0.5rem;
+            overflow: hidden;
+        }
+
+        strong {
+            display: block;
+            color: #8d6cff;
+        }
+    }
+
+    &__description {
+        max-width: 30rem;
+        color: #a8a8b2;
+    }
+
+    &__grid {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+        margin-top: 5rem;
+    }
+}
+
+.projects-archive {
+    position: relative;
+    margin-top: 7rem;
+
+    &__header {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        padding-bottom: 2.2rem;
+        border-bottom: 0.1rem solid rgba(255, 255, 255, 0.1);
+    }
+
+    &__heading {
+        display: flex;
+        align-items: baseline;
+        gap: 1.2rem;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+        text-transform: uppercase;
+
+        strong {
+            color: #8d6cff;
+        }
+    }
+
+    &__count {
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #777780;
+        letter-spacing: 0.08em;
+    }
+
+    &__filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    &__filter {
+        min-height: 3.6rem;
+        padding: 0 1.6rem;
+        border: 0.1rem solid rgba(255, 255, 255, 0.14);
+        border-radius: 10rem;
+        color: #a8a8b2;
+        font-size: 1.2rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        transition:
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            color 0.3s ease;
+
+        &.is-active {
+            background: #8d6cff;
+            border-color: #8d6cff;
+            color: #fff;
+        }
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.4rem;
+        margin-top: 2.2rem;
+    }
+
+    &__item {
+        border: 0.1rem solid rgba(255, 255, 255, 0.09);
+        border-radius: 1.6rem;
+        background: #17171e;
+        overflow: hidden;
+        transition:
+            background-color 0.3s ease,
+            border-color 0.3s ease;
+
+        &.is-hidden {
+            display: none;
+        }
+    }
+
+    &__link {
+        display: grid;
+        grid-template-columns: 10.8rem 1fr auto;
+        grid-template-areas:
+            'thumb name arrow'
+            'thumb stack year';
+        align-items: center;
+        column-gap: 1.4rem;
+        row-gap: 0.8rem;
+        padding: 1.2rem;
+    }
+
+    &__thumb {
+        grid-area: thumb;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        border-radius: 1rem;
+        background: #23212c;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    &__num {
+        display: none;
+    }
+
+    &__name {
+        grid-area: name;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        min-width: 0;
+
+        span {
+            font-size: 1.6rem;
+            font-weight: 600;
+            line-height: 1.2;
+            color: #f5f5f5;
+            transition: color 0.3s ease;
+        }
+
+        small {
+            font-size: 1.2rem;
+            line-height: 1.35;
+            color: #8c8c98;
+            display: -webkit-box;
+            -webkit-line-clamp: 1;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    }
+
+    &__type {
+        display: none;
+    }
+
+    &__stack {
+        grid-area: stack;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        span {
+            padding: 0.3rem 0.75rem;
+            border: 0.1rem solid rgba(255, 255, 255, 0.1);
+            border-radius: 10rem;
+            font-size: 1rem;
+            color: #b5b5c0;
+            transition:
+                border-color 0.3s ease,
+                color 0.3s ease;
+        }
+    }
+
+    &__year {
+        grid-area: year;
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: #777780;
+        text-align: right;
+    }
+
+    &__arrow {
+        grid-area: arrow;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 3.2rem;
+        height: 3.2rem;
+        border: 0.1rem solid rgba(255, 255, 255, 0.14);
+        border-radius: 50%;
+        color: #f5f5f5;
+        transition:
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            transform 0.3s ease;
+    }
+
+    &__preview {
+        display: none;
+    }
+
+    &__actions {
+        display: flex;
+        justify-content: center;
+        margin-top: 2.8rem;
+
+        &[hidden] {
+            display: none;
+        }
+    }
+
+    &__more {
+        min-width: 19rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .projects-section {
+        padding: 12rem 0 16rem;
+
+        &__heading {
+            gap: 4rem;
+        }
+
+        &__heading-main {
+            flex-direction: row;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 4rem;
+        }
+
+        &__title {
+            flex-shrink: 0;
+        }
+
+        &__description {
+            text-align: end;
+            max-width: 35rem;
+        }
+
+        &__grid {
+            gap: 10rem;
+            margin-top: 8rem;
+        }
+    }
+
+    .projects-archive {
+        margin-top: 12rem;
+
+        &__header {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 3rem;
+        }
+
+        &__count {
+            font-size: 1.8rem;
+        }
+
+        &__filter {
+            min-height: 4rem;
+            padding: 0 2rem;
+            font-size: 1.3rem;
+
+            &:hover {
+                border-color: rgba(141, 108, 255, 0.7);
+                color: #f5f5f5;
+            }
+        }
+
+        &__list {
+            gap: 0;
+            margin-top: 0;
+        }
+
+        &__item {
+            border: none;
+            border-bottom: 0.1rem solid rgba(255, 255, 255, 0.08);
+            border-radius: 0;
+            background: transparent;
+
+            &:hover {
+                background: rgba(141, 108, 255, 0.06);
+                border-color: rgba(141, 108, 255, 0.35);
+
+                .projects-archive__name span {
+                    color: #a58cff;
+                }
+
+                .projects-archive__stack span {
+                    border-color: rgba(141, 108, 255, 0.35);
+                    color: #f5f5f5;
+                }
+
+                .projects-archive__arrow {
+                    background: #8d6cff;
+                    border-color: #8d6cff;
+                    transform: rotate(45deg);
+                }
+            }
+        }
+
+        &__thumb {
+            display: none;
+        }
+
+        &__link {
+            grid-template-columns: 5rem minmax(22rem, 1.5fr) 15rem minmax(20rem, 1fr) 6.5rem 4.4rem;
+            grid-template-areas: 'num name type stack year arrow';
+            column-gap: 2.2rem;
+            row-gap: 0;
+            padding: 2.4rem 1.8rem;
+        }
+
+        &__num {
+            grid-area: num;
+            display: block;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #777780;
+            letter-spacing: 0.08em;
+        }
+
+        &__name {
+            gap: 0.4rem;
+
+            span {
+                font-size: 2.2rem;
+            }
+
+            small {
+                font-size: 1.4rem;
+                -webkit-line-clamp: unset;
+            }
+        }
+
+        &__type {
+            grid-area: type;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #a8a8b2;
+        }
+
+        &__stack {
+            justify-content: flex-start;
+            gap: 0.6rem;
+
+            span {
+                padding: 0.5rem 1.1rem;
+                font-size: 1.2rem;
+            }
+        }
+
+        &__year {
+            font-size: 1.4rem;
+        }
+
+        &__arrow {
+            width: 4.4rem;
+            height: 4.4rem;
+        }
+
+        &__preview {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 30;
+            display: block;
+            width: 34rem;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            border: 0.1rem solid rgba(255, 255, 255, 0.16);
+            border-radius: 1.6rem;
+            background: #18181e;
+            box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.55);
+            pointer-events: none;
+            opacity: 0;
+            visibility: hidden;
+            will-change: transform, opacity;
+        }
+
+        &__preview-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}

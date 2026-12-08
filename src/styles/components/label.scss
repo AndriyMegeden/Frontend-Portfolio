@@ -1,0 +1,27 @@
+.label {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: #a8a8b2;
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    &::before {
+        content: '';
+        display: block;
+        width: 0.8rem;
+        height: 0.8rem;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #8d6cff;
+        box-shadow: 0 0 1.4rem rgba(141, 108, 255, 0.8);
+    }
+}
+
+
+@media (min-width: 768px) {
+    .label {
+        font-size: 1.4rem;
+    }
+}

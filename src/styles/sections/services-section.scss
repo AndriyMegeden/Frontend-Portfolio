@@ -1,0 +1,444 @@
+.services-section {
+    position: relative;
+    padding: 8rem 0 10rem;
+    color: #f5f5f5;
+
+    &__heading {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    &__heading-main {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+        line-height: 0.9;
+        letter-spacing: -0.06em;
+
+        .word {
+            display: block;
+            padding-right: 0.5rem;
+            overflow: hidden;
+        }
+
+        strong {
+            display: block;
+            color: #8d6cff;
+        }
+    }
+
+    &__description {
+        max-width: 34rem;
+        color: #a8a8b2;
+    }
+
+    &__layout {
+        display: flex;
+        flex-direction: column;
+        gap: 2.6rem;
+        margin-top: 4.8rem;
+    }
+
+    &__nav {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    &__tab {
+        display: flex;
+        align-items: center;
+        gap: 1.4rem;
+        width: 100%;
+        padding: 1.8rem 2rem;
+        border: 0.1rem solid rgba(255, 255, 255, 0.09);
+        border-radius: 1.6rem;
+        background: #16161d;
+        text-align: left;
+        color: #a8a8b2;
+        transition:
+            border-color 0.35s ease,
+            background-color 0.35s ease,
+            color 0.35s ease,
+            transform 0.35s ease;
+
+        &.is-active {
+            border-color: rgba(141, 108, 255, 0.55);
+            background: rgba(141, 108, 255, 0.12);
+            color: #fff;
+
+            .services-section__num {
+                color: #8d6cff;
+            }
+
+            .services-section__tab-arrow {
+                opacity: 1;
+                color: #8d6cff;
+                transform: translate(0.2rem, -0.2rem);
+            }
+        }
+    }
+
+    &__num {
+        font-size: 1.25rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #777780;
+        transition: color 0.3s ease;
+    }
+
+    &__tab-title {
+        flex: 1;
+        font-size: 1.75rem;
+        font-weight: 600;
+        line-height: 1.2;
+    }
+
+    &__tab-arrow {
+        font-size: 1.6rem;
+        opacity: 0.35;
+        transition:
+            opacity 0.3s ease,
+            transform 0.3s ease,
+            color 0.3s ease;
+    }
+
+    &__stage {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 0.1rem solid rgba(255, 255, 255, 0.12);
+        border-radius: 2.2rem;
+        background: #15151d;
+    }
+
+    &__visual {
+        position: relative;
+        padding: 2.2rem 1.8rem;
+        overflow: hidden;
+        border-bottom: 0.1rem solid rgba(255, 255, 255, 0.08);
+        background:
+            radial-gradient(circle at 80% 20%, rgba(141, 108, 255, 0.24), transparent 55%),
+            radial-gradient(circle at 15% 85%, rgba(0, 210, 255, 0.14), transparent 50%),
+            #111118;
+    }
+
+    &__browser {
+        overflow: hidden;
+        border: 0.1rem solid rgba(255, 255, 255, 0.12);
+        border-radius: 1.4rem;
+        background: rgba(20, 20, 28, 0.85);
+        backdrop-filter: blur(1rem);
+    }
+
+    &__browser-bar {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 1rem 1.4rem;
+        border-bottom: 0.1rem solid rgba(255, 255, 255, 0.08);
+
+        i {
+            width: 0.7rem;
+            height: 0.7rem;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+
+            &:first-child {
+                background: #8d6cff;
+            }
+        }
+
+        span {
+            margin-left: 0.8rem;
+            font-size: 1.05rem;
+            letter-spacing: 0.06em;
+            color: #8c8c98;
+        }
+    }
+
+    &__wireframe {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        min-height: 17rem;
+        padding: 1.6rem;
+    }
+
+    &__wf-block {
+        border: 0.1rem solid rgba(255, 255, 255, 0.12);
+        border-radius: 1rem;
+        background: rgba(255, 255, 255, 0.04);
+        transition:
+            transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1),
+            background-color 0.45s ease,
+            border-color 0.45s ease,
+            height 0.45s ease;
+
+        &--hero {
+            height: 7.4rem;
+            border-color: rgba(141, 108, 255, 0.35);
+            background: linear-gradient(135deg, rgba(141, 108, 255, 0.26), rgba(0, 210, 255, 0.08));
+        }
+
+        &--card {
+            height: 4.8rem;
+        }
+    }
+
+    &__wf-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    &__wf-pill {
+        position: absolute;
+        right: 1.6rem;
+        bottom: 1.6rem;
+        padding: 0.5rem 1.2rem;
+        border: 0.1rem solid rgba(141, 108, 255, 0.5);
+        border-radius: 10rem;
+        background: rgba(16, 16, 24, 0.88);
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        color: #c5b6ff;
+    }
+
+    /* Унікальні візуальні трансформації під кожну послугу */
+    &__visual[data-service-visual='corporate'] {
+        .services-section__wf-block--hero {
+            height: 4.4rem;
+            background: linear-gradient(90deg, rgba(0, 210, 255, 0.2), rgba(141, 108, 255, 0.16));
+            border-color: rgba(0, 210, 255, 0.4);
+        }
+
+        .services-section__wf-block--card {
+            height: 7.8rem;
+            border-color: rgba(255, 255, 255, 0.18);
+        }
+    }
+
+    &__visual[data-service-visual='wordpress'] {
+        .services-section__wf-block--hero {
+            height: 5.4rem;
+            border-style: dashed;
+            border-color: rgba(141, 108, 255, 0.65);
+        }
+
+        .services-section__wf-block--card:nth-child(1) {
+            background: rgba(141, 108, 255, 0.2);
+            border-color: rgba(141, 108, 255, 0.45);
+        }
+
+        .services-section__wf-block--card:nth-child(2) {
+            transform: translateY(-0.6rem);
+            background: rgba(0, 210, 255, 0.16);
+            border-color: rgba(0, 210, 255, 0.4);
+        }
+    }
+
+    &__visual[data-service-visual='figma'] {
+        .services-section__wireframe {
+            background-image:
+                linear-gradient(rgba(141, 108, 255, 0.12) 0.1rem, transparent 0.1rem),
+                linear-gradient(90deg, rgba(141, 108, 255, 0.12) 0.1rem, transparent 0.1rem);
+            background-size: 2rem 2rem;
+        }
+
+        .services-section__wf-block--hero {
+            border-color: #00d2ff;
+            background: rgba(0, 210, 255, 0.1);
+        }
+
+        .services-section__wf-block--card {
+            border-style: dashed;
+            border-color: rgba(255, 107, 157, 0.55);
+        }
+    }
+
+    &__visual[data-service-visual='animations'] {
+        .services-section__wf-block--hero {
+            transform: rotate(-1.5deg) scale(0.98);
+            background: linear-gradient(135deg, rgba(141, 108, 255, 0.35), rgba(255, 107, 157, 0.22));
+            border-color: rgba(255, 107, 157, 0.5);
+        }
+
+        .services-section__wf-block--card:nth-child(1) {
+            transform: translateY(0.5rem) rotate(-3deg);
+        }
+
+        .services-section__wf-block--card:nth-child(2) {
+            transform: translateY(-0.8rem);
+            border-color: rgba(141, 108, 255, 0.6);
+        }
+
+        .services-section__wf-block--card:nth-child(3) {
+            transform: translateY(0.4rem) rotate(3deg);
+        }
+    }
+
+    &__details {
+        display: flex;
+        flex-direction: column;
+        gap: 1.8rem;
+        padding: 2.4rem 2rem 2.6rem;
+    }
+
+    &__details-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    &__details-title {
+        margin: 0;
+        font-size: 2.4rem;
+        font-weight: 600;
+    }
+
+    &__timeline {
+        padding: 0.45rem 1.2rem;
+        border: 0.1rem solid rgba(141, 108, 255, 0.4);
+        border-radius: 10rem;
+        background: rgba(141, 108, 255, 0.12);
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: #c5b6ff;
+    }
+
+    &__details-desc {
+        margin: 0;
+        font-size: 1.45rem;
+        line-height: 1.6;
+        color: #b4b4c0;
+    }
+
+    &__deliverables {
+        padding-top: 1.6rem;
+        border-top: 0.1rem dashed rgba(255, 255, 255, 0.12);
+
+        span {
+            display: block;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            color: #8d6cff;
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.8rem;
+            font-size: 1.4rem;
+            color: #d6d6de;
+
+            &::before {
+                content: '>';
+                position: absolute;
+                left: 0;
+                color: #8d6cff;
+                font-weight: 700;
+            }
+        }
+    }
+}
+
+@media (min-width: 768px) {
+    .services-section {
+        padding: 12rem 0 14rem;
+
+        &__heading {
+            gap: 4rem;
+        }
+
+        &__heading-main {
+            flex-direction: row;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 4rem;
+        }
+
+        &__title {
+            flex-shrink: 0;
+        }
+
+        &__description {
+            text-align: end;
+            max-width: 38rem;
+        }
+
+        &__layout {
+            display: grid;
+            grid-template-columns: minmax(32rem, 0.95fr) minmax(0, 1.35fr);
+            align-items: stretch;
+            gap: 3.2rem;
+            margin-top: 7rem;
+        }
+
+        &__nav {
+            justify-content: space-between;
+            gap: 1.2rem;
+        }
+
+        &__tab {
+            padding: 2.2rem 2.4rem;
+            border-radius: 2rem;
+
+            &:hover {
+                border-color: rgba(141, 108, 255, 0.45);
+                color: #fff;
+                transform: translateX(0.4rem);
+            }
+        }
+
+        &__tab-title {
+            font-size: 2.1rem;
+        }
+
+        &__stage {
+            border-radius: 2.6rem;
+        }
+
+        &__visual {
+            padding: 3rem 3.2rem;
+        }
+
+        &__wireframe {
+            min-height: 20rem;
+            padding: 2rem;
+        }
+
+        &__details {
+            padding: 3rem 3.2rem 3.4rem;
+        }
+
+        &__details-title {
+            font-size: 3rem;
+        }
+
+        &__details-desc {
+            font-size: 1.55rem;
+        }
+
+        &__deliverables li {
+            font-size: 1.5rem;
+        }
+    }
+}

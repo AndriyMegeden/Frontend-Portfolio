@@ -1,0 +1,209 @@
+.skills-section {
+    position: relative;
+    padding: 8rem 0 10rem;
+    color: #f5f5f5;
+
+    &__heading {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    &__heading-main {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+
+        .word {
+            display: block;
+            padding-right: 0.5rem;
+            overflow: hidden;
+        }
+
+        strong {
+            display: block;
+            color: #8d6cff;
+        }
+    }
+
+    &__description {
+        max-width: 34rem;
+        color: #a8a8b2;
+    }
+
+    &__arena {
+        position: relative;
+        margin-top: 4.4rem;
+        overflow: hidden;
+        border: 0.1rem solid rgba(255, 255, 255, 0.12);
+        border-radius: 2.4rem;
+        background:
+            radial-gradient(circle at 50% 100%, rgba(141, 108, 255, 0.2), transparent 58%),
+            radial-gradient(circle at 15% 15%, rgba(0, 210, 255, 0.12), transparent 45%),
+            radial-gradient(rgba(255, 255, 255, 0.08) 0.1rem, transparent 0.1rem),
+            #14141b;
+        background-size: auto, auto, 2.4rem 2.4rem, auto;
+    }
+
+    &__arena-bar {
+        position: relative;
+        z-index: 5;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1.4rem 1.8rem;
+        border-bottom: 0.1rem solid rgba(255, 255, 255, 0.08);
+        background: rgba(16, 16, 22, 0.65);
+        backdrop-filter: blur(1rem);
+    }
+
+    &__arena-hint {
+        font-size: 1.1rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        color: #8c8c98;
+    }
+
+    &__reset {
+        min-height: 3.4rem;
+        padding: 0 1.4rem;
+        border: 0.1rem solid rgba(255, 255, 255, 0.16);
+        border-radius: 10rem;
+        background: rgba(255, 255, 255, 0.04);
+        color: #f5f5f5;
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        transition:
+            border-color 0.3s ease,
+            background-color 0.3s ease;
+    }
+
+    &__stage {
+        position: relative;
+        width: 100%;
+        height: 60rem;
+        overflow: hidden;
+        touch-action: none;
+        user-select: none;
+    }
+
+    &__pill {
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 4.6rem;
+        padding: 0 2rem;
+        border: 0.15rem solid transparent;
+        border-radius: 10rem;
+        font-size: 1.5rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        cursor: grab;
+        will-change: transform;
+        user-select: none;
+        box-shadow: 0 1rem 2.4rem rgba(0, 0, 0, 0.32);
+
+        &:active {
+            cursor: grabbing;
+            z-index: 20;
+        }
+
+        &--purple {
+            background: #8d6cff;
+            color: #fff;
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        &--white {
+            background: #f5f5f5;
+            color: #101014;
+        }
+
+        &--cyan {
+            background: rgba(0, 210, 255, 0.14);
+            border-color: rgba(0, 210, 255, 0.55);
+            color: #7ee8ff;
+            backdrop-filter: blur(0.8rem);
+        }
+
+        &--pink {
+            background: rgba(255, 107, 157, 0.14);
+            border-color: rgba(255, 107, 157, 0.55);
+            color: #ff9ec0;
+            backdrop-filter: blur(0.8rem);
+        }
+
+        &--dark {
+            background: #1f1f2a;
+            border-color: rgba(255, 255, 255, 0.18);
+            color: #f5f5f5;
+        }
+    }
+}
+
+@media (min-width: 768px) {
+    .skills-section {
+        padding: 12rem 0 14rem;
+
+        &__heading {
+            gap: 4rem;
+        }
+
+        &__heading-main {
+            flex-direction: row;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 4rem;
+        }
+
+        &__title {
+            flex-shrink: 0;
+        }
+
+        &__description {
+            text-align: end;
+            max-width: 36rem;
+        }
+
+        &__arena {
+            margin-top: 6rem;
+            border-radius: 3rem;
+        }
+
+        &__arena-bar {
+            padding: 1.8rem 2.8rem;
+        }
+
+        &__reset {
+            min-height: 3.8rem;
+            padding: 0 1.8rem;
+            font-size: 1.25rem;
+
+            &:hover {
+                border-color: #8d6cff;
+                background: #8d6cff;
+            }
+        }
+
+        &__stage {
+            height: 50rem;
+        }
+
+        &__pill {
+            height: 6rem;
+            padding: 0 3rem;
+            font-size: 2.1rem;
+        }
+    }
+}

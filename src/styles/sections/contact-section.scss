@@ -1,0 +1,148 @@
+.contact-section {
+    position: relative;
+    padding: 4rem 0 10rem;
+    color: #f5f5f5;
+
+    &__card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3.6rem;
+        padding: 3.6rem 2.2rem;
+        overflow: hidden;
+        border: 0.1rem solid rgba(255, 255, 255, 0.12);
+        border-radius: 2.4rem;
+        background:
+            radial-gradient(circle at 85% 20%, rgba(141, 108, 255, 0.28), transparent 50%),
+            radial-gradient(circle at 15% 85%, rgba(0, 210, 255, 0.14), transparent 46%),
+            #15151d;
+    }
+
+    &__top {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.4rem;
+        width: 100%;
+    }
+
+    &__status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.9rem;
+        min-height: 3.4rem;
+        padding: 0.5rem 1.4rem;
+        border: 0.1rem solid rgba(74, 222, 128, 0.28);
+        border-radius: 10rem;
+        background: rgba(74, 222, 128, 0.08);
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #bbf7d0;
+    }
+
+    &__dot {
+        width: 0.8rem;
+        height: 0.8rem;
+        border-radius: 50%;
+        background: #4ade80;
+        box-shadow: 0 0 1rem #4ade80;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+
+        .word {
+            display: block;
+            padding-right: 0.5rem;
+            overflow: hidden;
+        }
+
+        strong {
+            color: #8d6cff;
+        }
+    }
+
+    &__actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.2rem;
+        width: 100%;
+    }
+
+    &__copy {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        min-height: 5rem;
+        gap: 0.5rem;
+        padding: 0.5rem 2.2rem;
+        border: 0.1rem dashed rgba(255, 255, 255, 0.22);
+        border-radius: 10rem;
+        background: rgba(255, 255, 255, 0.03);
+        color: #e4e4ec;
+        font-size: 1.4rem;
+        font-weight: 500;
+        justify-content: center;
+        transition:
+            border-color 0.3s ease,
+            background-color 0.3s ease;
+
+        &.is-copied {
+            border-color: #4ade80;
+            background: rgba(74, 222, 128, 0.1);
+
+            .contact-section__copy-hint {
+                color: #4ade80;
+            }
+        }
+    }
+
+    &__copy-hint {
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #a58cff;
+    }
+}
+
+@media (min-width: 768px) {
+    .contact-section {
+        padding: 4rem 0 12rem;
+
+        &__card {
+            gap: 4.8rem;
+            padding: 6.4rem;
+            border-radius: 3.2rem;
+        }
+
+        &__top {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        &__actions {
+            flex-direction: row;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1.6rem;
+        }
+
+        &__copy {
+            min-height: 5.4rem;
+            padding: 0 2.4rem;
+            font-size: 1.55rem;
+            gap: 1.6rem;
+
+            &:hover {
+                border-color: rgba(141, 108, 255, 0.7);
+                background: rgba(141, 108, 255, 0.08);
+            }
+        }
+    }
+}

@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Andrii — Frontend Developer specializing in responsive websites, custom WordPress themes, and smooth GSAP interactions." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Andrii — Frontend Developer</title>
+</head>
+
+<body>
+    <div id="loader"></div>
+
+
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+
+                <a class="header__logo" href="/">
+                    ANDRII<span>.</span>
+                </a>
+
+                <nav class="header__nav">
+                    <a href="#experience" data-i18n="navExperience">Experience</a>
+                    <a href="#projects" data-i18n="navProjects">Projects</a>
+                    <a href="#skills" data-i18n="navSkills">Skills</a>
+                    <a href="#contact" data-i18n="navContact">Contact</a>
+                </nav>
+
+                <div class="header__actions">
+                    <div class="header__lang" role="group" aria-label="Language switcher">
+                        <button class="header__lang-btn is-active" type="button" data-lang-btn="en"
+                            aria-pressed="true">EN</button>
+                        <button class="header__lang-btn" type="button" data-lang-btn="uk"
+                            aria-pressed="false">UA</button>
+                    </div>
+
+                    <a class="header__contact button button--primary" href="#contact">
+                        <span data-i18n="headerCta">Let's talk</span>
+                        <svg class="button__icon" viewBox="3 3 10 10" width="12" height="12" fill="none"
+                            aria-hidden="true">
+                            <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+
+                    <button class="header__menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+    <div class="menu">
+        <div class="menu__wrap" data-lenis-prevent>
+
+            <nav class="menu__nav">
+                <a href="#experience" data-i18n="navExperience">Experience</a>
+                <a href="#projects" data-i18n="navProjects">Projects</a>
+                <a href="#skills" data-i18n="navSkills">Skills</a>
+                <a href="#contact" data-i18n="navContact">Contact</a>
+            </nav>
+
+            <div class="menu__bottom">
+
+                <div class="menu__info">
+                    <span data-i18n="menuRole">FRONTEND DEVELOPER</span>
+                    <span data-i18n="menuStatus">OPEN TO WORK</span>
+                </div>
+
+                <div class="menu__links">
+                    <a href="mailto:andriemeheden@gmail.com">andriemeheden@gmail.com</a>
+                    <a href="https://t.me/+380996406084" target="_blank" rel="noopener noreferrer">Telegram</a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-section__inner">
+
+                    <div class="hero-section__content">
+                        <h1 class="hero-section__title h1" text-split title-anim data-i18n-html="heroTitle">
+                            FRONTEND
+                            <strong>DEVELOPER.</strong>
+                        </h1>
+
+                        <p class="hero-section__description p" data-i18n="heroDesc">
+                            I turn designs into fast, responsive websites with clean code, smooth interactions and
+                            attention to every detail.
+                        </p>
+
+                        <div class="hero-section__actions">
+                            <a class="hero-section__button button button--primary" href="#projects">
+                                <span data-i18n="heroBtnProjects">View projects</span>
+                                <svg class="button__icon" viewBox="3 3 10 10" width="12" height="12" fill="none"
+                                    aria-hidden="true">
+                                    <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+
+                            <a class="hero-section__button button button--secondary" href="#contact"
+                                data-i18n="heroBtnContact">
+                                Contact me
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-section__visual">
+
+                        <div class="hero-section__visual-bg"></div>
+
+                        <div class="hero-section__visual-card">
+                            <div class="hero-section__visual-image">
+                                <img src="/src/assets/images/webp/andrii-photo.webp" alt="Andrii Meheden — Frontend Developer">
+                            </div>
+                        </div>
+
+                        <span class="hero-section__tag hero-section__tag--top" data-i18n="heroTagTop">
+                            100+ WEBSITES
+                        </span>
+
+                        <span class="hero-section__tag hero-section__tag--left" data-i18n="heroTagLeft">
+                            ANIMATIONS
+                        </span>
+
+                        <span class="hero-section__tag hero-section__tag--right" data-i18n="heroTagRight">
+                            PIXEL PERFECT
+                        </span>
+
+                        <span class="hero-section__bottom-label" data-i18n="heroBottomLabel">
+                            OPEN TO WORK
+                        </span>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="experience-section" id="experience">
+            <div class="container">
+                <div class="experience-section__heading">
+                    <div class="experience-section__label label">
+                        <span data-i18n="expLabel">01 / experience</span>
+                    </div>
+
+                    <div class="experience-section__heading-main">
+                        <h2 class="experience-section__title h2" text-split title-anim data-i18n-html="expTitle">
+                            BUILT FOR
+                            <strong>PRODUCTION.</strong>
+                        </h2>
+
+                        <p class="experience-section__description p" data-i18n="expDesc">
+                            Real commercial work for agencies &amp; clients across Europe and the US.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-section__stats">
+                    <div class="experience-section__stat">
+                        <span class="experience-section__stat-value" data-count-to="2" data-count-suffix="+">2+</span>
+                        <span class="experience-section__stat-label" data-i18n="expStat1">Years in commercial dev</span>
+                    </div>
+
+                    <div class="experience-section__stat">
+                        <span class="experience-section__stat-value" data-count-to="100" data-count-suffix="+">100+</span>
+                        <span class="experience-section__stat-label" data-i18n="expStat2">Team websites shipped</span>
+                    </div>
+
+                    <div class="experience-section__stat">
+                        <span class="experience-section__stat-value" data-count-to="15" data-count-suffix="+">15+</span>
+                        <span class="experience-section__stat-label" data-i18n="expStat3">Full frontend &amp; WP builds</span>
+                    </div>
+
+                    <div class="experience-section__stat">
+                        <span class="experience-section__stat-value">EU &amp; US</span>
+                        <span class="experience-section__stat-label" data-i18n="expStat4">Clients in EU &amp; US</span>
+                    </div>
+                </div>
+
+                <div class="experience-section__summary">
+                    <div class="experience-section__summary-item">
+                        <span class="experience-section__summary-tag" data-i18n="expTeamTag">ROOKS TEAM · 2 YEARS</span>
+                        <p data-i18n="expTeamText">
+                            Worked in a web agency team on 100+ commercial sites — collaborating with designers and
+                            developers on responsive layouts, sliders, animations, technical SEO, Email/Telegram forms,
+                            and client fixes.
+                        </p>
+                    </div>
+
+                    <div class="experience-section__summary-item">
+                        <span class="experience-section__summary-tag" data-i18n="expSoloTag">FRONTEND + WP · 15+ SITES</span>
+                        <p data-i18n="expSoloText">
+                            Owned the full frontend and WordPress integration on 15+ websites: Figma to BEM SCSS,
+                            custom ACF setup, WordPress configuration, and smooth GSAP interactions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-section__marquees" aria-hidden="true">
+                <div class="experience-section__marquee experience-section__marquee--text" data-marquee-track="right">
+                    <div class="experience-section__marquee-group">
+                        <span data-i18n="marqueeLanding">LANDING PAGES</span>
+                        <i></i>
+                        <span class="is-outline" data-i18n="marqueeWp">CUSTOM WORDPRESS</span>
+                        <i></i>
+                        <span data-i18n="marqueeFigma">FIGMA → CODE</span>
+                        <i></i>
+                        <span class="is-outline" data-i18n="marqueeMotion">GSAP MOTION</span>
+                        <i></i>
+                        <span data-i18n="marqueeCorp">CORPORATE SITES</span>
+                        <i></i>
+                    </div>
+                    <div class="experience-section__marquee-group">
+                        <span data-i18n="marqueeLanding">LANDING PAGES</span>
+                        <i></i>
+                        <span class="is-outline" data-i18n="marqueeWp">CUSTOM WORDPRESS</span>
+                        <i></i>
+                        <span data-i18n="marqueeFigma">FIGMA → CODE</span>
+                        <i></i>
+                        <span class="is-outline" data-i18n="marqueeMotion">GSAP MOTION</span>
+                        <i></i>
+                        <span data-i18n="marqueeCorp">CORPORATE SITES</span>
+                        <i></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="projects-section__heading">
+                    <div class="projects-section__label label">
+                        <span data-i18n="projectsLabel">02 / works</span>
+                    </div>
+
+                    <div class="projects-section__heading-main">
+                        <h2 class="projects-section__title h2" text-split title-anim data-i18n-html="projectsTitle">
+                            SELECTED
+                            <strong>PROJECTS.</strong>
+                        </h2>
+
+                        <p class="projects-section__description p" data-i18n="projectsDesc">
+                            A selection of websites built with attention to detail,
+                            performance and user experience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="projects-section__grid">
+
+                    <article class="project-card">
+                        <a class="project-card__link" href="https://annemariechaker.com/" target="_blank"
+                            rel="noopener noreferrer">
+
+                            <div class="project-card__preview">
+                                <img class="project-card__image" src="/src/assets/images/webp/amc-poster.webp"
+                                    alt="Anne Marie Chaker website preview" loading="lazy">
+
+                                <span class="project-card__index">01 / 03</span>
+
+                                <span class="project-card__button button button--primary" aria-hidden="true">
+                                    <span data-i18n="viewProject">VIEW PROJECT</span>
+                                    <svg class="button__icon" viewBox="3 3 10 10" width="12" height="12" fill="none"
+                                        aria-hidden="true">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+
+                                <span class="project-card__overlay"></span>
+                            </div>
+
+                            <div class="project-card__info">
+                                <div class="project-card__main">
+                                    <span class="project-card__category" data-i18n="p1Cat">
+                                        PERSONAL BRAND / WORDPRESS
+                                    </span>
+
+                                    <h3 class="project-card__title h3">
+                                        Anne Marie Chaker
+                                    </h3>
+
+                                    <p class="project-card__description" data-i18n="p1Desc">
+                                        Full frontend development, smooth custom animations, and a tailored WordPress
+                                        admin panel for effortless content editing.
+                                    </p>
+                                </div>
+
+                                <div class="project-card__meta">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>SCSS</span>
+                                    <span>GSAP</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <a class="project-card__link" href="https://cargo-f58.com/" target="_blank"
+                            rel="noopener noreferrer">
+
+                            <div class="project-card__preview">
+                                <img class="project-card__image" src="/src/assets/images/webp/cargo-poster.webp"
+                                    alt="Cargo F58 logistics website preview" loading="lazy">
+
+                                <span class="project-card__index">02 / 03</span>
+
+                                <span class="project-card__button button button--primary" aria-hidden="true">
+                                    <span data-i18n="viewProject">VIEW PROJECT</span>
+                                    <svg class="button__icon" viewBox="3 3 10 10" width="12" height="12" fill="none"
+                                        aria-hidden="true">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+
+                                <span class="project-card__overlay"></span>
+                            </div>
+
+                            <div class="project-card__info">
+                                <div class="project-card__main">
+                                    <span class="project-card__category" data-i18n="p2Cat">
+                                        CORPORATE WEBSITE
+                                    </span>
+
+                                    <h3 class="project-card__title h3">
+                                        Cargo F58
+                                    </h3>
+
+                                    <p class="project-card__description" data-i18n="p2Desc">
+                                        Built all pages from design mockups with responsive layout, smooth motion, and
+                                        a custom WordPress setup for easy management.
+                                    </p>
+                                </div>
+
+                                <div class="project-card__meta">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>Swiper</span>
+                                    <span>GSAP</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <a class="project-card__link" href="https://incite.pl/" target="_blank"
+                            rel="noopener noreferrer">
+
+                            <div class="project-card__preview">
+                                <img class="project-card__image" src="/src/assets/images/webp/incite-poster.webp"
+                                    alt="Incite agency website preview" loading="lazy">
+
+                                <span class="project-card__index">03 / 03</span>
+
+                                <span class="project-card__button button button--primary" aria-hidden="true">
+                                    <span data-i18n="viewProject">VIEW PROJECT</span>
+                                    <svg class="button__icon" viewBox="3 3 10 10" width="12" height="12" fill="none"
+                                        aria-hidden="true">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+
+                                <span class="project-card__overlay"></span>
+                            </div>
+
+                            <div class="project-card__info">
+                                <div class="project-card__main">
+                                    <span class="project-card__category" data-i18n="p3Cat">
+                                        DIGITAL AGENCY / MULTILINGUAL
+                                    </span>
+
+                                    <h3 class="project-card__title h3">
+                                        Incite
+                                    </h3>
+
+                                    <p class="project-card__description" data-i18n="p3Desc">
+                                        Multi-page website for a Polish client — built most of the pages, custom
+                                        animations, and WordPress integration.
+                                    </p>
+                                </div>
+
+                                <div class="project-card__meta">
+                                    <span>WordPress</span>
+                                    <span>CPT</span>
+                                    <span>Lenis</span>
+                                    <span>GSAP</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="projects-archive">
+                    <div class="projects-archive__header">
+                        <div class="projects-archive__heading">
+                            <h3 class="projects-archive__title h3" data-i18n-html="moreTitle">
+                                MORE <strong>PROJECTS</strong>
+                            </h3>
+                            <span class="projects-archive__count" data-archive-count>01</span>
+                        </div>
+
+                        <div class="projects-archive__filters" role="tablist" aria-label="Filter projects by category">
+                            <button class="projects-archive__filter is-active" type="button" data-filter="all"
+                                role="tab" aria-selected="true" data-i18n="filterAll">All</button>
+                            <button class="projects-archive__filter" type="button" data-filter="wordpress"
+                                role="tab" aria-selected="false" data-i18n="filterWp">WordPress</button>
+                            <button class="projects-archive__filter" type="button" data-filter="landing"
+                                role="tab" aria-selected="false" data-i18n="filterLanding">Landing</button>
+                            <button class="projects-archive__filter" type="button" data-filter="animations"
+                                role="tab" aria-selected="false" data-i18n="filterAnim">Animations</button>
+                        </div>
+                    </div>
+
+                    <ul class="projects-archive__list">
+                        <li class="projects-archive__item" data-category="wordpress"
+                            data-preview="/src/assets/images/webp/rymasoza-poster.webp">
+                            <a class="projects-archive__link" href="https://www.rymasoza.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/rymasoza-poster.webp"
+                                        alt="Rymasoza wedding dresses website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">04</span>
+                                <div class="projects-archive__name">
+                                    <span>Rymasoza</span>
+                                    <small data-i18n="archRymasozaSub">Wedding dresses brand — full frontend &amp; WordPress build</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archRymasozaType">Catalog</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>SCSS</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress animations"
+                            data-preview="/src/assets/images/webp/romanroyss-poster.webp">
+                            <a class="projects-archive__link" href="https://www.romanroyss.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/romanroyss-poster.webp"
+                                        alt="Roman Royss website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">05</span>
+                                <div class="projects-archive__name">
+                                    <span>Roman Royss</span>
+                                    <small data-i18n="archRomanSub">Magician &amp; mentalist — Figma to code, animations &amp; WordPress</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archRomanType">Personal</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>GSAP</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress"
+                            data-preview="/src/assets/images/webp/averites-poster.webp">
+                            <a class="projects-archive__link" href="https://averites.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/averites-poster.webp"
+                                        alt="Averites international law firm website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">06</span>
+                                <div class="projects-archive__name">
+                                    <span>Averites</span>
+                                    <small data-i18n="archAveritesSub">International law firm — WordPress architecture, admin panel &amp; team build</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archAveritesType">Corporate</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>EN / UA</span>
+                                </div>
+                                <span class="projects-archive__year">2026</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress landing"
+                            data-preview="/src/assets/images/webp/gutdeutsch-poster.webp">
+                            <a class="projects-archive__link" href="https://www.gut-deutsch.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/gutdeutsch-poster.webp"
+                                        alt="Gut Deutsch online school website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">07</span>
+                                <div class="projects-archive__name">
+                                    <span>Gut Deutsch</span>
+                                    <small data-i18n="archGutSub">Online German school — team frontend, WordPress integration &amp; UI animations</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archGutType">Education</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>SCSS</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress animations"
+                            data-preview="/src/assets/images/webp/familybud-poster.webp">
+                            <a class="projects-archive__link" href="https://familybud.com.ua/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/familybud-poster.webp"
+                                        alt="Family Bud interactive residential plan preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">08</span>
+                                <div class="projects-archive__name">
+                                    <span>Family Bud</span>
+                                    <small data-i18n="archFamilySub">Real estate developer — interactive house &amp; apartment selector, pages &amp; WordPress</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archFamilyType">Real Estate</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>Interactive Map</span>
+                                    <span>ACF</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress landing animations"
+                            data-preview="/src/assets/images/webp/auraresident-poster.webp">
+                            <a class="projects-archive__link" href="https://www.auraresident.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/auraresident-poster.webp"
+                                        alt="Aura Resident interactive apartment map preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">09</span>
+                                <div class="projects-archive__name">
+                                    <span>Aura Resident</span>
+                                    <small data-i18n="archAuraSub">Residential complex — interactive section &amp; apartment map + WordPress integration</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archAuraType">Landing</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>Interactive Map</span>
+                                    <span>ACF</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress animations"
+                            data-preview="/src/assets/images/webp/neuronslab-poster.webp">
+                            <a class="projects-archive__link" href="https://neurons-lab.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/neuronslab-poster.webp"
+                                        alt="Neurons Lab AI consultancy website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">10</span>
+                                <div class="projects-archive__name">
+                                    <span>Neurons Lab</span>
+                                    <small data-i18n="archNeuronsSub">AI consultancy — key frontend pages, WordPress integration &amp; UI animations</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archNeuronsType">AI / Tech</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>SCSS</span>
+                                    <span>GSAP</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress"
+                            data-preview="/src/assets/images/webp/altbertha-poster.webp">
+                            <a class="projects-archive__link" href="https://altbertha.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/altbertha-poster.webp"
+                                        alt="ALTBertha language school website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">11</span>
+                                <div class="projects-archive__name">
+                                    <span>ALTBertha</span>
+                                    <small data-i18n="archAltSub">Language school — WordPress integration, lead forms, email delivery &amp; frontend fixes</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archAltType">Education</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>Forms</span>
+                                    <span>ACF</span>
+                                </div>
+                                <span class="projects-archive__year">2025</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="wordpress"
+                            data-preview="/src/assets/images/webp/performax-poster.webp">
+                            <a class="projects-archive__link" href="https://performax-gmbh.de/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/performax-poster.webp"
+                                        alt="Performax GmbH engineering website preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">12</span>
+                                <div class="projects-archive__name">
+                                    <span>Performax GmbH</span>
+                                    <small data-i18n="archPerformaxSub">German engineering company — full frontend &amp; WordPress build (EN / DE)</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archPerformaxType">Corporate</span>
+                                <div class="projects-archive__stack">
+                                    <span>WordPress</span>
+                                    <span>ACF</span>
+                                    <span>EN / DE</span>
+                                </div>
+                                <span class="projects-archive__year">2026</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="projects-archive__item" data-category="landing wordpress"
+                            data-preview="/src/assets/images/webp/harvestafoods-poster.webp">
+                            <a class="projects-archive__link" href="https://harvestafoods.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <div class="projects-archive__thumb">
+                                    <img src="/src/assets/images/webp/harvestafoods-poster.webp"
+                                        alt="Harvesta Foods B2B landing page preview" loading="lazy">
+                                </div>
+                                <span class="projects-archive__num">13</span>
+                                <div class="projects-archive__name">
+                                    <span>Harvesta Foods</span>
+                                    <small data-i18n="archHarvestaSub">International B2B agro trade — complete responsive landing page build</small>
+                                </div>
+                                <span class="projects-archive__type" data-i18n="archHarvestaType">Landing</span>
+                                <div class="projects-archive__stack">
+                                    <span>HTML / SCSS</span>
+                                    <span>JavaScript</span>
+                                    <span>WordPress</span>
+                                </div>
+                                <span class="projects-archive__year">2026</span>
+                                <span class="projects-archive__arrow" aria-hidden="true">
+                                    <svg viewBox="3 3 10 10" width="14" height="14" fill="none">
+                                        <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="projects-archive__actions" data-archive-actions>
+                        <button class="projects-archive__more button button--secondary" type="button"
+                            data-archive-more>
+                            Show more
+                        </button>
+                    </div>
+
+                    <div class="projects-archive__preview" aria-hidden="true">
+                        <img class="projects-archive__preview-img" src="/src/assets/images/webp/rymasoza-poster.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <div class="skills-section__heading">
+                    <div class="skills-section__label label">
+                        <span data-i18n="skillsLabel">03 / stack &amp; craft</span>
+                    </div>
+
+                    <div class="skills-section__heading-main">
+                        <h2 class="skills-section__title h2" text-split title-anim data-i18n-html="skillsTitle">
+                            TECH
+                            <strong>PLAYGROUND.</strong>
+                        </h2>
+
+                        <p class="skills-section__description p" data-i18n="skillsDesc">
+                            Grab, drag, and throw my core stack around.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skills-section__arena" data-physics-arena>
+                    <div class="skills-section__arena-bar">
+                        <span class="skills-section__arena-hint" data-i18n="skillsHint">DRAG OR THROW PILLS</span>
+                        <button class="skills-section__reset" type="button" data-physics-reset
+                            data-i18n="skillsReset">
+                            Drop again ↻
+                        </button>
+                    </div>
+
+                    <div class="skills-section__stage" data-physics-stage>
+                        <div class="skills-section__pill skills-section__pill--white" data-pill>HTML5</div>
+                        <div class="skills-section__pill skills-section__pill--purple" data-pill>SCSS / BEM</div>
+                        <div class="skills-section__pill skills-section__pill--dark" data-pill>JavaScript</div>
+                        <div class="skills-section__pill skills-section__pill--cyan" data-pill>WordPress</div>
+                        <div class="skills-section__pill skills-section__pill--purple" data-pill>ACF</div>
+                        <div class="skills-section__pill skills-section__pill--pink" data-pill>GSAP</div>
+                        <div class="skills-section__pill skills-section__pill--dark" data-pill>PHP</div>
+                        <div class="skills-section__pill skills-section__pill--cyan" data-pill>Figma → Code</div>
+                        <div class="skills-section__pill skills-section__pill--white" data-pill>Responsive UI</div>
+                        <div class="skills-section__pill skills-section__pill--dark" data-pill>Vite</div>
+                        <div class="skills-section__pill skills-section__pill--purple" data-pill>Git</div>
+                        <div class="skills-section__pill skills-section__pill--pink" data-pill>Technical SEO</div>
+                        <div class="skills-section__pill skills-section__pill--dark" data-pill>Swiper</div>
+                        <div class="skills-section__pill skills-section__pill--cyan" data-pill>Lenis</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-section__card">
+                    <div class="contact-section__top">
+                        <div class="contact-section__label label">
+                            <span data-i18n="contactLabel">04 / contact</span>
+                        </div>
+
+                        <div class="contact-section__status">
+                            <span class="contact-section__dot" aria-hidden="true"></span>
+                            <span data-i18n="contactStatus">Open to remote work &amp; projects</span>
+                        </div>
+                    </div>
+
+                    <h2 class="contact-section__title h2" text-split title-anim data-i18n-html="contactTitle">
+                        LET'S
+                        <strong>TALK.</strong>
+                    </h2>
+
+                    <div class="contact-section__actions">
+                        <a class="button button--primary" href="https://t.me/+380996406084" target="_blank"
+                            rel="noopener noreferrer" data-magnetic>
+                            <span data-i18n="contactTg">Telegram</span>
+                            <svg class="button__icon" viewBox="3 3 10 10" width="12" height="12" fill="none"
+                                aria-hidden="true">
+                                <path d="M5 11L11 5M7 5H11V9" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+
+                        <a class="button button--secondary" href="mailto:andriemeheden@gmail.com" data-magnetic
+                            data-i18n="contactEmail">
+                            Send Email
+                        </a>
+
+                        <button class="contact-section__copy" type="button" data-copy-email="andriemeheden@gmail.com"
+                            data-magnetic>
+                            <span data-copy-label>andriemeheden@gmail.com</span>
+                            <span class="contact-section__copy-hint" data-copy-hint data-i18n="copyBtn">Copy</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <a class="footer__logo" href="#">
+                    ANDRII<span>.</span>
+                </a>
+
+                <div class="footer__socials">
+                    <a href="https://t.me/+380996406084" target="_blank" rel="noopener noreferrer">Telegram</a>
+                    <a href="mailto:andriemeheden@gmail.com">Email</a>
+                    <a href="https://github.com/AndriyMegeden" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/andriy-meheden/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </div>
+
+                <div class="footer__right">
+                    <span class="footer__copy" data-i18n="footerCopy">&copy; 2026 Andrii. All rights reserved.</span>
+                    <a class="footer__top" href="#" aria-label="Back to top">
+                        <span data-i18n="footerTop">Top</span>
+                        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                            <path d="M8 12.5V3.5M4 7.5L8 3.5L12 7.5" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/js/main.js"></script>
+</body>
+
+</html>

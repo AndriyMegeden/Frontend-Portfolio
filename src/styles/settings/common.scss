@@ -1,0 +1,186 @@
+@use 'the-new-css-reset/css/reset.css';
+@use './fonts.scss';
+@use './utils.scss';
+@use './typo.scss';
+@use '../components/label.scss';
+@use '../components/button.scss';
+@use '../components/header.scss';
+@use '../components/footer.scss';
+@use '../components/menu.scss';
+
+* {
+  box-sizing: border-box;
+
+  &::before,
+  &::after {
+    box-sizing: border-box;
+  }
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Poppins', 'Manrope', sans-serif;
+  font-weight: 400;
+  background: #101014;
+  color: #FFF;
+  overflow-x: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+
+img,
+picture,
+svg,
+video,
+canvas {
+  display: block;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+a {
+  color: currentColor;
+  text-decoration: none;
+  outline: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+
+button {
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+input,
+textarea,
+select,
+button {
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+}
+
+input,
+textarea,
+select {
+  background: none;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+#loader {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  background: #020513;
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.3s ease;
+
+  &.loading-ended {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.word,
+.char {
+  display: inline-block;
+}
+
+.wrapper {
+  overflow: hidden;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+img {
+  max-width: none;
+  max-height: none;
+}
+
+.container {
+  width: 100%;
+  padding: 0 1.5rem;
+
+  @media (min-width: 768px) {
+    padding: 0 6rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .cursor-trail {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    pointer-events: none;
+  }
+
+  .cursor-trail__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .cursor-trail__particle {
+    position: fixed;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: #8d6cff;
+    box-shadow:
+      0 0 1rem #8d6cff,
+      0 0 3rem #8d6cff;
+    transform: translate(-50%, -50%);
+  }
+}

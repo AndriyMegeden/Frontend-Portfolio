@@ -1,0 +1,87 @@
+.h1 {
+    font-size: clamp(4.2rem, 12vw, 5.8rem);
+    line-height: 0.92;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+}
+
+.h2 {
+    font-size: clamp(3.6rem, 10.5vw, 4.8rem);
+    line-height: 0.98;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+}
+
+.h3 {
+    font-size: 2.6rem;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+.p {
+    font-size: 1.6rem;
+    line-height: 1.5;
+}
+
+/* Запас всередині overflow:hidden для SplitText (крапки над Ї/Й, хвости Щ/Ц/Д) */
+[title-anim] .word {
+    padding-top: 0.16em;
+    padding-bottom: 0.12em;
+    margin-top: -0.16em;
+    margin-bottom: -0.12em;
+}
+
+html[lang='uk'] {
+    .h1 {
+        font-size: clamp(3.4rem, 9.8vw, 5rem);
+        line-height: 1.04;
+        letter-spacing: -0.03em;
+    }
+
+    .h2 {
+        font-size: clamp(3.2rem, 9vw, 4.4rem);
+        line-height: 1.06;
+        letter-spacing: -0.03em;
+    }
+
+    .h3 {
+        line-height: 1.15;
+    }
+}
+
+@media (min-width: 768px) {
+    .h1 {
+        font-size: clamp(7.2rem, 8.8vw, 14rem);
+        line-height: 0.9;
+        letter-spacing: -0.03em;
+    }
+
+    .h2 {
+        font-size: clamp(5.2rem, 6vw, 8rem);
+        line-height: 0.95;
+        letter-spacing: -0.05em;
+        text-transform: uppercase;
+    }
+
+    .h3 {
+        font-size: 4rem;
+    }
+
+    .p {
+        font-size: 1.8rem;
+    }
+
+    html[lang='uk'] {
+        .h1 {
+            font-size: clamp(5.8rem, 7.2vw, 11.6rem);
+            line-height: 1.02;
+            letter-spacing: -0.03em;
+        }
+
+        .h2 {
+            font-size: clamp(4.6rem, 5.2vw, 7.4rem);
+            line-height: 1.04;
+            letter-spacing: -0.04em;
+        }
+    }
+}
