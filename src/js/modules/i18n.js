@@ -91,6 +91,9 @@ export const TRANSLATIONS = {
     archHarvestaSub:
       "International B2B agro trade: complete responsive landing page build",
     archHarvestaType: "Landing",
+    archPentarmSub:
+      "Fiberglass pools & spas: responsive frontend layout & complex WordPress integration",
+    archPentarmType: "Corporate",
 
     skillsLabel: "Toolkit",
     skillsTitle: "TECH <strong>PLAYGROUND.</strong>",
@@ -200,6 +203,9 @@ export const TRANSLATIONS = {
     archHarvestaSub:
       "Міжнародна B2B-торгівля агропродукцією: повна розробка адаптивного лендінгу",
     archHarvestaType: "Лендінг",
+    archPentarmSub:
+      "Преміальні басейни та спа: адаптивна верстка й складна натяжка на WordPress",
+    archPentarmType: "Корпоративний",
 
     skillsLabel: "Інструменти",
     skillsTitle: "<strong>СТЕК.</strong>",

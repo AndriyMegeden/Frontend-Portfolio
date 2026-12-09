@@ -13,6 +13,7 @@ import auraresidentPoster from "../../assets/images/webp/auraresident-poster.web
 import altberthaPoster from "../../assets/images/webp/altbertha-poster.webp";
 import performaxPoster from "../../assets/images/webp/performax-poster.webp";
 import harvestafoodsPoster from "../../assets/images/webp/harvestafoods-poster.webp";
+import pentarmpoolsPoster from "../../assets/images/webp/pentarmpools-poster.webp";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -29,6 +30,7 @@ const PREVIEW_MAP = {
     "/src/assets/images/webp/altbertha-poster.webp": altberthaPoster,
     "/src/assets/images/webp/performax-poster.webp": performaxPoster,
     "/src/assets/images/webp/harvestafoods-poster.webp": harvestafoodsPoster,
+    "/src/assets/images/webp/pentarmpools-poster.webp": pentarmpoolsPoster,
 };
 
 const initProjectsArchive = (section) => {
