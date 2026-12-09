@@ -1,27 +1,35 @@
 .label {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
-    color: #a8a8b2;
+    gap: 1.6rem;
+    width: 100%;
+    color: #c6c6d2;
     font-size: 1.1rem;
-    letter-spacing: 0.08em;
+    font-weight: 600;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
 
-    &::before {
+    span {
+        flex-shrink: 0;
+    }
+
+    &::after {
         content: '';
         display: block;
-        width: 0.8rem;
-        height: 0.8rem;
-        flex-shrink: 0;
-        border-radius: 50%;
-        background: #8d6cff;
-        box-shadow: 0 0 1.4rem rgba(141, 108, 255, 0.8);
+        flex: 1;
+        height: 0.1rem;
+        background: linear-gradient(
+            90deg,
+            rgba(232, 93, 56, 0.55) 0%,
+            rgba(255, 255, 255, 0.1) 45%,
+            transparent 100%
+        );
     }
 }
 
-
 @media (min-width: 768px) {
     .label {
-        font-size: 1.4rem;
+        gap: 2.2rem;
+        font-size: 1.25rem;
     }
 }

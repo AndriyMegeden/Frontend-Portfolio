@@ -10,7 +10,6 @@ import averitesPoster from "../../assets/images/webp/averites-poster.webp";
 import gutdeutschPoster from "../../assets/images/webp/gutdeutsch-poster.webp";
 import familybudPoster from "../../assets/images/webp/familybud-poster.webp";
 import auraresidentPoster from "../../assets/images/webp/auraresident-poster.webp";
-import neuronslabPoster from "../../assets/images/webp/neuronslab-poster.webp";
 import altberthaPoster from "../../assets/images/webp/altbertha-poster.webp";
 import performaxPoster from "../../assets/images/webp/performax-poster.webp";
 import harvestafoodsPoster from "../../assets/images/webp/harvestafoods-poster.webp";
@@ -27,7 +26,6 @@ const PREVIEW_MAP = {
     "/src/assets/images/webp/gutdeutsch-poster.webp": gutdeutschPoster,
     "/src/assets/images/webp/familybud-poster.webp": familybudPoster,
     "/src/assets/images/webp/auraresident-poster.webp": auraresidentPoster,
-    "/src/assets/images/webp/neuronslab-poster.webp": neuronslabPoster,
     "/src/assets/images/webp/altbertha-poster.webp": altberthaPoster,
     "/src/assets/images/webp/performax-poster.webp": performaxPoster,
     "/src/assets/images/webp/harvestafoods-poster.webp": harvestafoodsPoster,

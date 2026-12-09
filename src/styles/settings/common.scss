@@ -28,8 +28,8 @@ body {
   min-height: 100vh;
   font-family: 'Poppins', 'Manrope', sans-serif;
   font-weight: 400;
-  background: #101014;
-  color: #FFF;
+  background: #0c0c0c;
+  color: #f0ede6;
   overflow-x: hidden;
   position: relative;
   z-index: 1;
@@ -105,7 +105,7 @@ ol {
   width: 100%;
   height: 100%;
   z-index: 1000;
-  background: #020513;
+  background: #0c0c0c;
   opacity: 1;
   pointer-events: auto;
   transition: opacity 0.3s ease;
@@ -174,13 +174,11 @@ img {
 
   .cursor-trail__particle {
     position: fixed;
-    width: 2rem;
-    height: 2rem;
+    width: 1.6rem;
+    height: 1.6rem;
     border-radius: 50%;
-    background: #8d6cff;
-    box-shadow:
-      0 0 1rem #8d6cff,
-      0 0 3rem #8d6cff;
+    background: #e85d38;
+    box-shadow: 0 0 1.2rem rgba(232, 93, 56, 0.35);
     transform: translate(-50%, -50%);
   }
 }

@@ -4,7 +4,7 @@
     position: relative;
     padding: 8rem 0 10rem;
     overflow: clip;
-    color: #f5f5f5;
+    color: #f0ede6;
 
     &__heading {
         display: flex;
@@ -30,13 +30,13 @@
 
         strong {
             display: block;
-            color: #8d6cff;
+            color: #e85d38;
         }
     }
 
     &__description {
         max-width: 30rem;
-        color: #a8a8b2;
+        color: #9a9790;
     }
 
     &__grid {
@@ -71,14 +71,14 @@
         text-transform: uppercase;
 
         strong {
-            color: #8d6cff;
+            color: #e85d38;
         }
     }
 
     &__count {
         font-size: 1.4rem;
         font-weight: 600;
-        color: #777780;
+        color: #73706a;
         letter-spacing: 0.08em;
     }
 
@@ -93,7 +93,7 @@
         padding: 0 1.6rem;
         border: 0.1rem solid rgba(255, 255, 255, 0.14);
         border-radius: 10rem;
-        color: #a8a8b2;
+        color: #9a9790;
         font-size: 1.2rem;
         font-weight: 600;
         letter-spacing: 0.06em;
@@ -104,8 +104,8 @@
             color 0.3s ease;
 
         &.is-active {
-            background: #8d6cff;
-            border-color: #8d6cff;
+            background: #e85d38;
+            border-color: #e85d38;
             color: #fff;
         }
     }
@@ -120,7 +120,7 @@
     &__item {
         border: 0.1rem solid rgba(255, 255, 255, 0.09);
         border-radius: 1.6rem;
-        background: #17171e;
+        background: #151515;
         overflow: hidden;
         transition:
             background-color 0.3s ease,
@@ -149,7 +149,7 @@
         aspect-ratio: 4 / 3;
         overflow: hidden;
         border-radius: 1rem;
-        background: #23212c;
+        background: #1c1c1c;
 
         img {
             display: block;
@@ -174,14 +174,14 @@
             font-size: 1.6rem;
             font-weight: 600;
             line-height: 1.2;
-            color: #f5f5f5;
+            color: #f0ede6;
             transition: color 0.3s ease;
         }
 
         small {
             font-size: 1.2rem;
             line-height: 1.35;
-            color: #8c8c98;
+            color: #85827b;
             display: -webkit-box;
             -webkit-line-clamp: 1;
             -webkit-box-orient: vertical;
@@ -215,7 +215,7 @@
         grid-area: year;
         font-size: 1.1rem;
         font-weight: 500;
-        color: #777780;
+        color: #73706a;
         text-align: right;
     }
 
@@ -228,7 +228,7 @@
         height: 3.2rem;
         border: 0.1rem solid rgba(255, 255, 255, 0.14);
         border-radius: 50%;
-        color: #f5f5f5;
+        color: #f0ede6;
         transition:
             background-color 0.3s ease,
             border-color 0.3s ease,
@@ -304,8 +304,8 @@
             font-size: 1.3rem;
 
             &:hover {
-                border-color: rgba(141, 108, 255, 0.7);
-                color: #f5f5f5;
+                border-color: rgba(232, 93, 56, 0.7);
+                color: #f0ede6;
             }
         }
 
@@ -321,21 +321,21 @@
             background: transparent;
 
             &:hover {
-                background: rgba(141, 108, 255, 0.06);
-                border-color: rgba(141, 108, 255, 0.35);
+                background: rgba(232, 93, 56, 0.06);
+                border-color: rgba(232, 93, 56, 0.35);
 
                 .projects-archive__name span {
-                    color: #a58cff;
+                    color: #f08060;
                 }
 
                 .projects-archive__stack span {
-                    border-color: rgba(141, 108, 255, 0.35);
-                    color: #f5f5f5;
+                    border-color: rgba(232, 93, 56, 0.35);
+                    color: #f0ede6;
                 }
 
                 .projects-archive__arrow {
-                    background: #8d6cff;
-                    border-color: #8d6cff;
+                    background: #e85d38;
+                    border-color: #e85d38;
                     transform: rotate(45deg);
                 }
             }
@@ -358,7 +358,7 @@
             display: block;
             font-size: 1.4rem;
             font-weight: 600;
-            color: #777780;
+            color: #73706a;
             letter-spacing: 0.08em;
         }
 
@@ -382,7 +382,7 @@
             font-weight: 600;
             letter-spacing: 0.08em;
             text-transform: uppercase;
-            color: #a8a8b2;
+            color: #9a9790;
         }
 
         &__stack {
@@ -415,7 +415,7 @@
             overflow: hidden;
             border: 0.1rem solid rgba(255, 255, 255, 0.16);
             border-radius: 1.6rem;
-            background: #18181e;
+            background: #161616;
             box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.55);
             pointer-events: none;
             opacity: 0;

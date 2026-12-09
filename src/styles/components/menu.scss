@@ -4,8 +4,8 @@
     z-index: 9;
     visibility: hidden;
     overflow: hidden;
-    background: #101014;
-    color: #f5f5f5;
+    background: #0c0c0c;
+    color: #f0ede6;
 
     &__wrap {
         width: 100%;
@@ -27,7 +27,7 @@
     }
 
     &__nav a {
-        color: #f5f5f5;
+        color: #f0ede6;
         font-size: clamp(4rem, 12vw, 7rem);
         font-weight: 600;
         line-height: 0.95;
@@ -53,11 +53,11 @@
             font-weight: 500;
             letter-spacing: 0.12em;
             text-transform: uppercase;
-            color: #777780;
+            color: #73706a;
         }
 
         span:last-child {
-            color: #8d6cff;
+            color: #e85d38;
         }
     }
 
@@ -67,7 +67,7 @@
         gap: 1rem;
 
         a {
-            color: #a8a8b2;
+            color: #9a9790;
             font-size: 1.4rem;
             font-weight: 500;
             text-decoration: none;

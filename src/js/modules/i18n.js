@@ -22,7 +22,7 @@ export const TRANSLATIONS = {
     heroTagRight: "PIXEL PERFECT",
     heroBottomLabel: "OPEN TO WORK",
 
-    expLabel: "01 / experience",
+    expLabel: "Background",
     expTitle: "BUILT FOR <strong>PRODUCTION.</strong>",
     expDesc:
       "2 years of commercial frontend development in a web agency team for EU & US clients.",
@@ -42,7 +42,7 @@ export const TRANSLATIONS = {
     marqueeMotion: "GSAP MOTION",
     marqueeCorp: "CORPORATE SITES",
 
-    projectsLabel: "02 / works",
+    projectsLabel: "Selected work",
     projectsTitle: "SELECTED <strong>PROJECTS.</strong>",
     projectsDesc:
       "A selection of websites built with attention to detail, performance and user experience.",
@@ -82,9 +82,6 @@ export const TRANSLATIONS = {
     archAuraSub:
       "Residential complex — interactive section & apartment map + WordPress integration",
     archAuraType: "Landing",
-    archNeuronsSub:
-      "AI consultancy — key frontend pages, WordPress integration & UI animations",
-    archNeuronsType: "AI / Tech",
     archAltSub:
       "Language school — WordPress integration, lead forms, email delivery & frontend fixes",
     archAltType: "Education",
@@ -95,13 +92,13 @@ export const TRANSLATIONS = {
       "International B2B agro trade — complete responsive landing page build",
     archHarvestaType: "Landing",
 
-    skillsLabel: "03 / stack & craft",
+    skillsLabel: "Toolkit",
     skillsTitle: "TECH <strong>PLAYGROUND.</strong>",
     skillsDesc: "Grab, drag, and throw my core stack around.",
     skillsHint: "DRAG OR THROW PILLS",
     skillsReset: "Drop again ↻",
 
-    contactLabel: "04 / contact",
+    contactLabel: "Get in touch",
     contactStatus: "Open to remote work & projects",
     contactTitle: "LET'S <strong>TALK.</strong>",
     contactTg: "Telegram",
@@ -134,7 +131,7 @@ export const TRANSLATIONS = {
     heroTagRight: "PIXEL PERFECT",
     heroBottomLabel: "ВІДКРИТИЙ ДО РОБОТИ",
 
-    expLabel: "01 / досвід",
+    expLabel: "Досвід",
     expTitle: "РЕАЛЬНИЙ <strong>ДОСВІД.</strong>",
     expDesc:
       "2 роки комерційної frontend-розробки в команді агенції для клієнтів з Європи та США.",
@@ -154,7 +151,7 @@ export const TRANSLATIONS = {
     marqueeMotion: "GSAP АНІМАЦІЇ",
     marqueeCorp: "КОРПОРАТИВНІ САЙТИ",
 
-    projectsLabel: "02 / роботи",
+    projectsLabel: "Роботи",
     projectsTitle: "ВИБРАНІ <strong>ПРОЄКТИ.</strong>",
     projectsDesc:
       "Добірка сайтів, створених з фокусом на деталі, швидкість та зручність користувача.",
@@ -194,9 +191,6 @@ export const TRANSLATIONS = {
     archAuraSub:
       "Житловий комплекс — інтерактивна карта секцій і квартир у команді та натяжка на WordPress",
     archAuraType: "Лендінг",
-    archNeuronsSub:
-      "AI-компанія — основна частина верстки, інтеграція з WordPress та UI-анімації",
-    archNeuronsType: "AI / Tech",
     archAltSub:
       "Онлайн-школа мов — інтеграція WordPress, налаштування форм, відправка на пошту та верстка",
     archAltType: "Освіта",
@@ -207,13 +201,13 @@ export const TRANSLATIONS = {
       "Міжнародна B2B-торгівля агропродукцією — повна розробка адаптивного лендінгу",
     archHarvestaType: "Лендінг",
 
-    skillsLabel: "03 / стек і навички",
+    skillsLabel: "Інструменти",
     skillsTitle: "<strong>СТЕК.</strong>",
     skillsDesc: "Хапай, тягай і кидай технології, з якими я працюю.",
     skillsHint: "ТЯГАЙ АБО КИДАЙ ПІГУЛКИ",
     skillsReset: "Скинути ще раз ↻",
 
-    contactLabel: "04 / контакти",
+    contactLabel: "Зв'язок",
     contactStatus: "Відкритий до віддаленої роботи та проєктів",
     contactTitle: "ДАВАЙ <strong>ПОГОВОРИМО.</strong>",
     contactTg: "Telegram",

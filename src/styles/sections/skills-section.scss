@@ -1,7 +1,7 @@
 .skills-section {
     position: relative;
     padding: 8rem 0 10rem;
-    color: #f5f5f5;
+    color: #f0ede6;
 
     &__heading {
         display: flex;
@@ -27,13 +27,13 @@
 
         strong {
             display: block;
-            color: #8d6cff;
+            color: #e85d38;
         }
     }
 
     &__description {
         max-width: 34rem;
-        color: #a8a8b2;
+        color: #9a9790;
     }
 
     &__arena {
@@ -43,11 +43,10 @@
         border: 0.1rem solid rgba(255, 255, 255, 0.12);
         border-radius: 2.4rem;
         background:
-            radial-gradient(circle at 50% 100%, rgba(141, 108, 255, 0.2), transparent 58%),
-            radial-gradient(circle at 15% 15%, rgba(0, 210, 255, 0.12), transparent 45%),
-            radial-gradient(rgba(255, 255, 255, 0.08) 0.1rem, transparent 0.1rem),
-            #14141b;
-        background-size: auto, auto, 2.4rem 2.4rem, auto;
+            radial-gradient(circle at 50% 100%, rgba(232, 93, 56, 0.1), transparent 55%),
+            radial-gradient(rgba(240, 237, 230, 0.06) 0.1rem, transparent 0.1rem),
+            #131313;
+        background-size: auto, 2.4rem 2.4rem, auto;
     }
 
     &__arena-bar {
@@ -59,7 +58,7 @@
         gap: 1rem;
         padding: 1.4rem 1.8rem;
         border-bottom: 0.1rem solid rgba(255, 255, 255, 0.08);
-        background: rgba(16, 16, 22, 0.65);
+        background: rgba(14, 14, 14, 0.65);
         backdrop-filter: blur(1rem);
     }
 
@@ -67,7 +66,7 @@
         font-size: 1.1rem;
         font-weight: 600;
         letter-spacing: 0.12em;
-        color: #8c8c98;
+        color: #85827b;
     }
 
     &__reset {
@@ -76,7 +75,7 @@
         border: 0.1rem solid rgba(255, 255, 255, 0.16);
         border-radius: 10rem;
         background: rgba(255, 255, 255, 0.04);
-        color: #f5f5f5;
+        color: #f0ede6;
         font-size: 1.15rem;
         font-weight: 600;
         letter-spacing: 0.04em;
@@ -88,7 +87,7 @@
     &__stage {
         position: relative;
         width: 100%;
-        height: 60rem;
+        height: 45rem;
         overflow: hidden;
         touch-action: none;
         user-select: none;
@@ -120,34 +119,34 @@
         }
 
         &--purple {
-            background: #8d6cff;
+            background: #e85d38;
             color: #fff;
             border-color: rgba(255, 255, 255, 0.2);
         }
 
         &--white {
-            background: #f5f5f5;
-            color: #101014;
+            background: #f0ede6;
+            color: #0c0c0c;
         }
 
         &--cyan {
-            background: rgba(0, 210, 255, 0.14);
-            border-color: rgba(0, 210, 255, 0.55);
-            color: #7ee8ff;
+            background: rgba(214, 199, 178, 0.14);
+            border-color: rgba(214, 199, 178, 0.55);
+            color: #e6dac8;
             backdrop-filter: blur(0.8rem);
         }
 
         &--pink {
-            background: rgba(255, 107, 157, 0.14);
-            border-color: rgba(255, 107, 157, 0.55);
-            color: #ff9ec0;
+            background: rgba(143, 168, 147, 0.14);
+            border-color: rgba(143, 168, 147, 0.55);
+            color: #b4c9b7;
             backdrop-filter: blur(0.8rem);
         }
 
         &--dark {
-            background: #1f1f2a;
+            background: #1c1c1c;
             border-color: rgba(255, 255, 255, 0.18);
-            color: #f5f5f5;
+            color: #f0ede6;
         }
     }
 }
@@ -191,8 +190,8 @@
             font-size: 1.25rem;
 
             &:hover {
-                border-color: #8d6cff;
-                background: #8d6cff;
+                border-color: #e85d38;
+                background: #e85d38;
             }
         }
 

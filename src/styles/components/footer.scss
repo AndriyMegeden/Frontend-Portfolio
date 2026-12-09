@@ -1,7 +1,7 @@
 .footer {
     padding: 3.2rem 0 4.4rem;
     border-top: 0.1rem solid rgba(255, 255, 255, 0.08);
-    color: #a8a8b2;
+    color: #9a9790;
 
     &__inner {
         display: flex;
@@ -14,10 +14,10 @@
         font-weight: 700;
         line-height: 1;
         letter-spacing: -0.04em;
-        color: #f5f5f5;
+        color: #f0ede6;
 
         span {
-            color: #8d6cff;
+            color: #e85d38;
         }
     }
 
@@ -45,7 +45,7 @@
 
     &__copy {
         font-size: 1.25rem;
-        color: #777780;
+        color: #73706a;
     }
 
     &__top {
@@ -59,7 +59,7 @@
         font-weight: 600;
         text-transform: uppercase;
         letter-spacing: 0.06em;
-        color: #f5f5f5;
+        color: #f0ede6;
         transition:
             border-color 0.3s ease,
             background-color 0.3s ease,
@@ -89,7 +89,7 @@
                 font-size: 1.5rem;
 
                 &:hover {
-                    color: #8d6cff;
+                    color: #e85d38;
                 }
             }
         }
@@ -106,8 +106,8 @@
 
         &__top {
             &:hover {
-                border-color: #8d6cff;
-                background: #8d6cff;
+                border-color: #e85d38;
+                background: #e85d38;
                 transform: translateY(-0.2rem);
             }
         }

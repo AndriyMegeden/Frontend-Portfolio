@@ -2,7 +2,7 @@
     position: relative;
     padding: 8rem 0 9rem;
     overflow: hidden;
-    color: #f5f5f5;
+    color: #f0ede6;
 
     &__heading {
         display: flex;
@@ -28,13 +28,13 @@
 
         strong {
             display: block;
-            color: #8d6cff;
+            color: #e85d38;
         }
     }
 
     &__description {
         max-width: 32rem;
-        color: #a8a8b2;
+        color: #9a9790;
     }
 
     &__stats {
@@ -51,7 +51,7 @@
         padding: 2rem 1.8rem;
         border: 0.1rem solid rgba(255, 255, 255, 0.09);
         border-radius: 1.8rem;
-        background: #16161d;
+        background: #141414;
         transition:
             border-color 0.35s ease,
             transform 0.35s ease;
@@ -62,13 +62,13 @@
         font-weight: 700;
         line-height: 1;
         letter-spacing: -0.04em;
-        color: #8d6cff;
+        color: #e85d38;
         font-variant-numeric: tabular-nums;
     }
 
     &__stat-label {
         font-size: 1.3rem;
-        color: #a8a8b2;
+        color: #9a9790;
     }
 
     &__summary {
@@ -85,7 +85,7 @@
         padding: 2.2rem 2rem;
         border: 0.1rem solid rgba(255, 255, 255, 0.09);
         border-radius: 1.8rem;
-        background: #16161d;
+        background: #141414;
         transition: border-color 0.35s ease;
 
         p {
@@ -99,13 +99,13 @@
     &__summary-tag {
         align-self: flex-start;
         padding: 0.4rem 1.1rem;
-        border: 0.1rem solid rgba(141, 108, 255, 0.35);
+        border: 0.1rem solid rgba(232, 93, 56, 0.35);
         border-radius: 10rem;
-        background: rgba(141, 108, 255, 0.1);
+        background: rgba(232, 93, 56, 0.1);
         font-size: 1.05rem;
         font-weight: 600;
         letter-spacing: 0.1em;
-        color: #c5b6ff;
+        color: #f2b8a2;
     }
 
     &__marquees {
@@ -137,7 +137,7 @@
             font-weight: 700;
             line-height: 1;
             letter-spacing: -0.04em;
-            color: #f5f5f5;
+            color: #f0ede6;
             white-space: nowrap;
 
             &.is-outline {
@@ -150,7 +150,7 @@
             width: 0.9rem;
             height: 0.9rem;
             border-radius: 50%;
-            background: #8d6cff;
+            background: #e85d38;
             flex-shrink: 0;
         }
     }
@@ -191,7 +191,7 @@
             border-radius: 2.2rem;
 
             &:hover {
-                border-color: rgba(141, 108, 255, 0.45);
+                border-color: rgba(232, 93, 56, 0.45);
                 transform: translateY(-0.4rem);
             }
         }
@@ -215,7 +215,7 @@
             border-radius: 2.2rem;
 
             &:hover {
-                border-color: rgba(141, 108, 255, 0.4);
+                border-color: rgba(232, 93, 56, 0.4);
             }
 
             p {
