@@ -25,11 +25,11 @@ export const TRANSLATIONS = {
     expLabel: "Background",
     expTitle: "BUILT FOR <strong>PRODUCTION.</strong>",
     expDesc:
-      "2 years of commercial frontend development in a web agency team for EU & US clients.",
+      "2 years of commercial frontend development in a web agency team for clients in Ukraine, Europe, the UK, and the US.",
     expStat1: "Years in commercial dev",
     expStat2: "Team websites shipped",
     expStat3: "Full frontend & WP builds",
-    expStat4: "Clients in EU & US",
+    expStat4: "Countries: UA, EU, UK & US",
     expTeamTag: "ROOKS TEAM · 2 YEARS (CURRENT)",
     expTeamText:
       "Frontend Developer at Rooks Team web agency (100+ commercial sites): collaborating with designers and developers on responsive layouts, sliders, animations, technical SEO, Email/Telegram forms, and client fixes.",
@@ -134,11 +134,11 @@ export const TRANSLATIONS = {
     expLabel: "Досвід",
     expTitle: "РЕАЛЬНИЙ <strong>ДОСВІД.</strong>",
     expDesc:
-      "2 роки комерційної frontend-розробки в команді агенції для клієнтів з Європи та США.",
+      "2 роки комерційної frontend-розробки в команді агенції для клієнтів з України, Європи, Великої Британії та США.",
     expStat1: "Роки в комерції",
     expStat2: "Комерційних сайтів у команді",
     expStat3: "Повний фронт + WP",
-    expStat4: "Клієнти з Європи та США",
+    expStat4: "Країн: Україна, ЄС, Британія та США",
     expTeamTag: "ROOKS TEAM · 2 РОКИ (ЗАРАЗ)",
     expTeamText:
       "Працюю Frontend-розробником у команді веб-агенції Rooks Team (100+ комерційних сайтів): тісна співпраця з дизайнерами та колегами: верстка, слайдери, анімації, технічне SEO, форми на пошту й Telegram, правки.",
