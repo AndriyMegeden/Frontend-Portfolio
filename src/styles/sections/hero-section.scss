@@ -57,20 +57,14 @@
 
     &__visual-bg {
         position: absolute;
-        top: 5%;
-        right: 5%;
-        width: 90%;
-        height: 90%;
+        top: 6%;
+        right: 6%;
+        width: 88%;
+        height: 88%;
+        border: 0.1rem solid rgba(240, 237, 230, 0.1);
         border-radius: 3rem;
-        background:
-            radial-gradient(circle at 30% 30%,
-                rgba(232, 93, 56, 0.36),
-                transparent 48%),
-            radial-gradient(circle at 75% 70%,
-                rgba(214, 199, 178, 0.22),
-                transparent 48%);
-        filter: blur(2.6rem);
-        transform: rotate(-8deg);
+        background: #141414;
+        transform: rotate(-6deg);
     }
 
     &__visual-card {
@@ -155,22 +149,22 @@
     &__tag--top {
         top: 6%;
         right: 2%;
-        color: #e85d38;
-        transform: rotate(8deg);
+        color: #f0ede6;
+        transform: rotate(6deg);
     }
 
     &__tag--left {
         bottom: 23%;
         left: 0;
         color: #d6c7b2;
-        transform: rotate(-7deg);
+        transform: rotate(-5deg);
     }
 
     &__tag--right {
         right: -4%;
         bottom: 12%;
-        color: #8fa893;
-        transform: rotate(5deg);
+        color: #e85d38;
+        transform: rotate(4deg);
     }
 
     &__bottom-label {

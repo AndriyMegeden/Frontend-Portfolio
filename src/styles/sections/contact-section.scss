@@ -10,12 +10,9 @@
         gap: 3.4rem;
         padding: 3.6rem 2.2rem;
         overflow: hidden;
-        border: 0.1rem solid rgba(255, 255, 255, 0.12);
+        border: 0.1rem solid rgba(240, 237, 230, 0.12);
         border-radius: 2.4rem;
-        background:
-            radial-gradient(circle at 88% 18%, rgba(232, 93, 56, 0.14), transparent 48%),
-            radial-gradient(circle at 12% 88%, rgba(214, 199, 178, 0.06), transparent 46%),
-            #141414;
+        background: #141414;
     }
 
     &__top {
